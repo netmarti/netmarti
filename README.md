@@ -1,6 +1,6 @@
 Hola 👋
 
-Mi nombre es Daniel, mi nick de inicio en la red "Netmarti".
+Mi nombre es Daniel, en la red "Netmarti".
 Curioso y apasionado por la tecnología, trato de ponerla al servicio del ser humano en las cosas cotidianas para ahorrar tiempo y dedicarnos a lo que realmente importa.
 
 Pasé de desarrollar aplicaciones nativas en iOS (Objective-C/Swift) en 2010 al desarrollo de agentes autónomos modernos y motores de inferencia LLM.
