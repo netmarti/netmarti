@@ -1,34 +1,39 @@
-Hola 👋
+# Hola, soy Daniel 👋
 
-Mi nombre es Daniel, en la red "Netmarti".
-Curioso y apasionado por la tecnología, trato de ponerla al servicio del ser humano en las cosas cotidianas para ahorrar tiempo y dedicarnos a lo que realmente importa.
+En la red, **netmarti**. Trabajo en la intersección de tecnología, ventas y mercados: uso herramientas digitales e inteligencia artificial para ahorrar tiempo en lo cotidiano y dedicarlo a lo que realmente importa.
 
-Pasé de desarrollar aplicaciones nativas en iOS (Objective-C/Swift) en 2010 al desarrollo de agentes autónomos modernos y motores de inferencia LLM.
+*I build practical tools at the intersection of AI, sales and markets — local-first whenever possible.*
 
-🛠️ Tech Stack Actual
-* AI & Agents: LangChain, TypeScript, Python, MCP Server architecture.
-* Systems: Rust, C++, Go (optimización de infraestructura).
-* Frontend/Mobile: Swift, React, Node.js.
+## En qué estoy ahora
 
-🔥 Proyectos Destacados
-| Proyecto | Descripción | Impacto |
-| :--- | :--- | :--- |
-| [browser-agent-kit](https://github.com/netmarti/browser-agent-kit) | Agentes IA que corren dentro del navegador con contexto real del DOM. | Arquitectura modular, error handling robusto, configurable. |
-| [codebase-memory-mcp](https://github.com/netmarti/codebase-memory-mcp)| Servidor MCP de alta performance para indexación de código. | Sub-ms queries, soporte multilenguaje, reducción de tokens. |
-| [openwiki](https://github.com/netmarti/openwiki) | CLI tool para mantener documentación de códigobases automáticamente. | Automatización de flujo de trabajo dev. |
+- **Contact center y venta telefónica:** neuroventas aplicadas a equipos de ventas, con especial interés en el sector de la energía y los mantenimientos de servicios del hogar. Venta ética, guiones como mapa y escucha real de llamadas.
+- **Mercados:** seguimiento sin ruido de oro y plata físicos y Bitcoin, con paneles en euros y reglas claras de cuándo un movimiento merece atención.
+- **IA y agentes locales:** agentes que corren en casa, con privacidad y coste cero, antes que depender siempre de la nube.
+- **Conocimiento personal:** Obsidian como sistema de notas y proyectos, sincronizado con Git.
+- **Podcast y valor por valor:** interés en la publicación independiente y los modelos V4V (Fountain, rss.com).
 
-📈 Trayectoria
-* 2024-Presente: Enfocado en Agentic Workflows y optimización de inferencia LLM.
-* 2010-2020: Desarrollo de Apps Móviles y Backend Enterprise (Java/PHP/Python).
+## Proyectos propios
 
-🏛️ Archivo Histórico
-Para mantener este perfil enfocado en IA y sistemas modernos, he movido mis proyectos experimentales anteriores (2010-2014) a un repositorio dedicado: [legacy-archive](https://github.com/netmarti/legacy-archive).
-Allí encontrarás mi evolución desde Objective-C hasta los primeros backend en Python.
+| Proyecto | Qué es |
+| :--- | :--- |
+| [oro-plata-proyeccion](https://github.com/netmarti/oro-plata-proyeccion) | Panel único de oro, plata y Bitcoin en euros: precios reales en vivo, variación, semáforo anti-ruido y gráfico. Publicado en [GitHub Pages](https://netmarti.github.io/oro-plata-proyeccion/). |
+| [local-agent-orchestrator](https://github.com/netmarti/local-agent-orchestrator) | Orquestador de agentes de IA locales con Ollama (Python): varios agentes especializados colaborando sin salir de tu máquina. |
+| [legacy-archive](https://github.com/netmarti/legacy-archive) | Archivo histórico 2010-2014: de iOS/Objective-C a los primeros backend. La trayectoria, separada del foco actual. |
 
-🛠️ Herramientas que he usado para llegar hasta aquí
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+## Herramientas que uso y estudio
+
+Mantengo forks de herramientas de agentes de IA y de Obsidian como biblioteca de trabajo — los uso y aprendo de ellos, sin atribuirme su autoría. Entre ellas: agentes en el navegador, memoria de código para agentes (MCP), documentación automática de bases de código y skills de Obsidian.
+
+## Trayectoria
+
+- **2024-hoy:** agentes de IA, automatización práctica y mercados.
+- **2010-2020:** aplicaciones móviles (iOS) y backend (Java/PHP/Python), con interés constante por la accesibilidad.
+
+## Stack habitual
+
 ![Python](https://img.shields.io/badge/Python-yellow?logo=python)
-![Rust](https://img.shields.io/badge/Rust-orange?logo=rust)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
 ![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
-
-[Ver mi historial completo de contribuciones](https://github.com/netmarti?tab=repositories&type=forked)
+![Obsidian](https://img.shields.io/badge/Obsidian-purple?logo=obsidian)
+![Git](https://img.shields.io/badge/Git-orange?logo=git)
